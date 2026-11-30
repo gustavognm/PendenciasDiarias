@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone: prancheta com três linhas marcadas nas cores de urgência -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,32h32a4,4 0,0 1,4 4v38a4,4 0,0 1,-4 4h-32a4,4 0,0 1,-4 -4v-38a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M40,42h6v6h-6z" />
+    <path
+        android:fillColor="#C5CAE9"
+        android:pathData="M50,43h18v4h-18z" />
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M40,52h6v6h-6z" />
+    <path
+        android:fillColor="#C5CAE9"
+        android:pathData="M50,53h14v4h-14z" />
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M40,62h6v6h-6z" />
+    <path
+        android:fillColor="#C5CAE9"
+        android:pathData="M50,63h16v4h-16z" />
+</vector>

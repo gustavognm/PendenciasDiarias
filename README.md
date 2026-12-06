@@ -4,6 +4,10 @@ Aplicativo Android, feito em **Kotlin** e **Jetpack Compose**, para organizar e 
 
 A ideia central é **não acumular tarefas inacabadas**. Cada contexto (Estudos/Trabalho, Casa/Pessoal e Urgências) tem uma **capacidade máxima de pendências ativas ao mesmo tempo**, o chamado limite WIP (*Work In Progress*). Quando o contexto lota, o app pede que você conclua algo antes de começar uma nova. Um painel em tempo real mostra o progresso de cada contexto e pinta de **verde, amarelo ou vermelho** o que está perto de vencer ou já atrasou.
 
+| | |
+|---|---|
+| **Protótipo no Figma** | [Abrir protótipo](https://www.figma.com/design/kaSXXZAV5AapLqYgHum9qq/Pendencias-Diarias?node-id=6-55) |
+
 ---
 
 ## Sumário

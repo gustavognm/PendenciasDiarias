@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "721072896625",
+    "project_id": "pendencias-diarias",
+    "storage_bucket": "pendencias-diarias.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721072896625:android:1ce7bb89f5900a184e39d0",
+        "android_client_info": {
+          "package_name": "br.edu.iftm.pendenciasdiarias"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVpFFn16S77AFoRMvmpI541Zy206Q1YVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

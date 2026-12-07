@@ -8,6 +8,18 @@ A ideia central é **não acumular tarefas inacabadas**. Cada contexto (Estudos/
 |---|---|
 | **Protótipo no Figma** | [Abrir protótipo](https://www.figma.com/design/kaSXXZAV5AapLqYgHum9qq/Pendencias-Diarias?node-id=6-55) |
 
+## Capturas de tela
+
+Telas do app rodando num Samsung Galaxy A54 (Android 16).
+
+| Login | Cadastro | Painel | Painel (atrasos e próximos vencimentos) |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/login.png" width="200" alt="Tela de login"> | <img src="docs/screenshots/cadastro.png" width="200" alt="Tela de cadastro"> | <img src="docs/screenshots/painel.png" width="200" alt="Painel com resumo operacional e carga por contexto"> | <img src="docs/screenshots/painel-urgencias.png" width="200" alt="Painel com Urgências esgotada e próximos vencimentos"> |
+
+| Nova pendência (capacidade esgotada) | Validação dos campos | Capacidade diária | Lista de pendências | Filtro e troca de status |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/nova-pendencia.png" width="160" alt="Nova pendência com aviso de capacidade esgotada"> | <img src="docs/screenshots/validacao.png" width="160" alt="Mensagens de validação no cadastro de pendência"> | <img src="docs/screenshots/capacidade.png" width="160" alt="Ajuste da capacidade diária por contexto"> | <img src="docs/screenshots/lista.png" width="160" alt="Lista de pendências com filtros"> | <img src="docs/screenshots/filtro-status.png" width="160" alt="Filtro por prioridade Alta e menu de status"> |
+
 ---
 
 ## Sumário
